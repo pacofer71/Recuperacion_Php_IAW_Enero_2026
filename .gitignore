@@ -1,0 +1,8 @@
+# Ignorar todos los scripts de shell
+*.sh
+
+# Ignorar todas las hojas de cálculo de LibreOffice/OpenOffice
+*.ods
+
+# Ignorar cualquier carpeta llamada "documentos" en cualquier nivel
+**/documentos/
